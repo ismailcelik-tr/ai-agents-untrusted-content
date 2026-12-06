@@ -15,7 +15,6 @@ Notes that fit neither topic stay out of the repo.
 
 - Everything in the repo is English: content, file and folder names. This overrides the global
   Turkish rule for files; chat stays Turkish.
-- The repo is public. No company names, personal data, or raw session logs.
 - Experiment rules: "Working rules" in `1-false-information/staging-experiment.md`.
 - When adding a source, verify its arXiv ID and date against the primary source. Mark unread ones
   "unread" and abstract-only ones "abstract only".
