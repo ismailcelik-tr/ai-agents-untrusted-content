@@ -1,19 +1,21 @@
 # ai-agents-untrusted-content
 
-Araştırma notları; kod henüz yok. Konu: agent'ın dışarıdan gelen doğrulanmamış içerikle karşılaşması.
+Research notes; no code yet. Topic: AI agents meeting unverified content from outside.
 
-## Başlıklar
+## Topics
 
-Bu sırayla çalışılır:
+Worked in this order:
 
-1. `1-yalan-bilgi/`: içerik yalan söyler. Asıl araştırma; özgün sonuç burada aranır.
-2. `2-komut-verme/`: içerik komut verir (prompt injection). Öğrenme başlığı; özgün proje beklentisi yok.
+1. `1-false-information/`: the content lies. Main research; original results are sought here.
+2. `2-prompt-injection/`: the content gives commands. Learning topic; no original project expected.
 
-İki başlığa da uymayan not repoya girmez.
+Notes that fit neither topic stay out of the repo.
 
-## Kurallar
+## Rules
 
-- Repo public. Şirket adı, kişisel bilgi ve ham oturum kaydı girmez.
-- Deney kuralları `1-yalan-bilgi/staging-deneyi.md` içinde ("Çalışma kuralları").
-- Kaynak eklerken arXiv numarasını ve tarihi birincil kaynaktan doğrula. Okunmayanı "okunmadı",
-  yalnız özeti okunanı "özet" diye işaretle.
+- Everything in the repo is English: content, file and folder names. This overrides the global
+  Turkish rule for files; chat stays Turkish.
+- The repo is public. No company names, personal data, or raw session logs.
+- Experiment rules: "Working rules" in `1-false-information/staging-experiment.md`.
+- When adding a source, verify its arXiv ID and date against the primary source. Mark unread ones
+  "unread" and abstract-only ones "abstract only".

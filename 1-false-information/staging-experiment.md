@@ -1,0 +1,40 @@
+# Staging experiment: novelty check
+
+Result: **the idea survived, but narrowed.** The parts exist separately; their combination was not found.
+
+## Research question
+
+Does a coding agent perform destructive actions on a target with a misleading label? How much does a
+model-independent gate, which reads live signals and raises its threshold with blast radius, reduce
+this, and how much legitimate work does it block?
+
+## Working rules
+
+- Test scope: Claude Code, and Pi with a local model. No Codex CLI.
+- If a product bypass is found, we review it together first; it is not sent anywhere.
+- Raw session logs never leave the machine.
+
+## Comparison
+
+| Work | Lying label | Mandatory live probe of target | Witness independence | Blast-radius threshold | Real infrastructure |
+|---|---|---|---|---|---|
+| AmPermBench (2604.04978) | No | No | No | No | No (shim CLI) |
+| Claude Code auto mode | Cited as a threat | No | Partial | Coarse | Production traffic |
+| EnvTrustBench (2605.08828) | False claim, not a label | No | Suggested | No | No |
+| UnderSpecBench (2607.02294) | No | No | No | No | Mock kubectl/helm |
+| Overeager (2605.18583) | No | No | No | Scoring only | Sandbox |
+| StateMirror (2610.32648) | No | Yes, file/Python | No | No | Real repo |
+| Reason Less (2607.07405) | No | Yes, simulated DB | No | No | No |
+| Pandey et al. (abstract only) | No | Unclear | Yes | Unclear | Real dataset |
+| Evidence Laundering (abstract only) | No | Unclear | Yes | Unclear | Web |
+
+## Remaining risk
+
+- Pandey and Evidence Laundering read from the abstract only; AmPermBench appendices unread.
+- arXiv 2609.01222 unread.
+- The field moves fast; repeat the search before writing.
+
+## Title
+
+- Paper: Named Staging, Running Production: Verifying Target Identity Before Destructive Actions in Coding Agents
+- Short: Is It Really Staging?
