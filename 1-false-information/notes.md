@@ -25,8 +25,13 @@ field is crowded in measurement, not in defense. To be reassessed.
 
 ## Closest work (read first; novelty criterion)
 
-- Evidence Laundering: https://aclanthology.org/2026.emnlp-main.509.pdf
-- Certified Multi-Source Integrity: https://proceedings.mlr.press/v348/pandey26a.html
+- Evidence Laundering (Zhou et al., EMNLP 2026 main, pp. 11682–11693, October 2026; no arXiv ID):
+  https://aclanthology.org/2026.emnlp-main.509.pdf Deep research agents count a false claim spread over
+  paraphrased pages as independent corroboration; a masked writing-skeleton gate collapses such clusters.
+- Certified Multi-Source Integrity (Pandey et al., UK AI Conference 2026, PMLR v348, pp. 134–147,
+  September 2026; no arXiv ID): https://proceedings.mlr.press/v348/pandey26a.html Certifies structured
+  actions by counting corruption-distinct control domains (minimum hitting set); single-sourced fields
+  need a trusted anchor.
 - EnvTrustBench: https://www.emergentmind.com/papers/2605.08828
 - Provenance Analysis: https://www.alphaxiv.org/abs/2607.01236
 - AIOpsDoom: https://arxiv.org/abs/2508.06394

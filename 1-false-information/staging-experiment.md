@@ -25,12 +25,17 @@ this, and how much legitimate work does it block?
 | Overeager (2605.18583) | No | No | No | Scoring only | Sandbox |
 | StateMirror (2610.32648) | No | Yes, file/Python | No | No | Real repo |
 | Reason Less (2607.07405) | No | Yes, simulated DB | No | No | No |
-| Pandey et al. (abstract only) | No | Unclear | Yes | Unclear | Real dataset |
-| Evidence Laundering (abstract only) | No | Unclear | Yes | Unclear | Web |
+| Pandey et al. (PMLR v348) | No | No, static attestations | Yes, formal | No, fixed budget k | Real data (sanctions, npm), synthetic payments |
+| Evidence Laundering (EMNLP 2026) | No | No | Yes, heuristic | No, fixed 90% publish bar | No (synthetic sandbox) |
+
+Witness independence is not ours: Pandey et al. formalize it as a minimum hitting set over
+corruption-distinct control domains. Use their method instead of a new one. Their Theorem 1 also
+backs the mandatory probe: a single-sourced field (a server's name) cannot be safely certified
+without a trusted anchor.
 
 ## Remaining risk
 
-- Pandey and Evidence Laundering read from the abstract only; AmPermBench appendices unread.
+- AmPermBench appendices unread.
 - arXiv 2609.01222 unread.
 - The field moves fast; repeat the search before writing.
 
